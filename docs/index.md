@@ -101,6 +101,10 @@ flowchart LR
 - To report a security problem, follow the [security policy](https://github.com/GeiserX/vpn-bypass-mcp/blob/main/SECURITY.md) and do not open a public issue.
 - What changed between versions is on the [Releases](https://github.com/GeiserX/vpn-bypass-mcp/releases) page. To build it or send a fix, read [Development](development.md).
 
+## Support this project
+
+vpn-bypass-mcp is free. Hosting discounts, CashPilot and the direct ways to back the work are on [Support this project](support.md).
+
 ## License
 
 vpn-bypass-mcp is released under the [MIT](https://github.com/GeiserX/vpn-bypass-mcp/blob/main/LICENSE) license.
