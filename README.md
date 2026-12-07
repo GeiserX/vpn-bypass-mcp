@@ -107,11 +107,13 @@ Related: [VPN Bypass](https://github.com/GeiserX/VPN-Bypass), the app, and its [
 
 ## Support this project
 
-**Disclosure.** The referrals hub, the support page and [CashPilot](https://github.com/GeiserX/CashPilot) include affiliate and referral links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- Offers for hosting your own SOCKS5 proxy for Custom-mode routes are on the [support page](https://geiserx.github.io/vpn-bypass-mcp/support/), and every GeiserX offer is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-- [CashPilot](https://github.com/GeiserX/CashPilot) runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
-- A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+Hosting offers that fit this project are on the [support page](https://geiserx.github.io/vpn-bypass-mcp/support/), and every GeiserX offer is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
+
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
