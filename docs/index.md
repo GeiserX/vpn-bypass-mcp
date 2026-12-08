@@ -101,9 +101,9 @@ flowchart LR
 - To report a security problem, follow the [security policy](https://github.com/GeiserX/vpn-bypass-mcp/blob/main/SECURITY.md) and do not open a public issue.
 - What changed between versions is on the [Releases](https://github.com/GeiserX/vpn-bypass-mcp/releases) page. To build it or send a fix, read [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-vpn-bypass-mcp is free. Hosting discounts, CashPilot and the direct ways to back the work are on [Support this project](support.md).
+Looking for a VPN with split tunnelling, or a launcher that can call this MCP server (10% off Raycast Pro)? See [Tools & Discounts](tools.md).
 
 ## License
 
