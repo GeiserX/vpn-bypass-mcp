@@ -107,7 +107,7 @@ Related: [VPN Bypass](https://github.com/GeiserX/VPN-Bypass), the app, and its [
 
 ## Useful tools & discounts
 
-A VPN with split tunnelling and an MCP-ready launcher that pair well with this server, with their discounts, are on the docs page **[Tools & Discounts](https://geiserx.github.io/vpn-bypass-mcp/tools/)**.
+A VPN with split tunnelling and an MCP-ready launcher that pair well with this server, with a discount on the launcher, are on the docs page **[Tools & Discounts](https://geiserx.github.io/vpn-bypass-mcp/tools/)**.
 
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
