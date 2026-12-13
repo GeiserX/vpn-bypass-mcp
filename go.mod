@@ -2,7 +2,8 @@ module github.com/geiserx/vpn-bypass-mcp
 
 go 1.27.3
 
-toolchain go1.27.4
+// go1.27.5 fixes GO-2026-7038, GO-2026-7049, GO-2026-7051 and GO-2026-7052.
+toolchain go1.27.5
 
 require (
 	github.com/mark3labs/mcp-go v1.7.0
