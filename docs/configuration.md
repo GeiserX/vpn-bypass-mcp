@@ -1,3 +1,8 @@
+---
+title: "Configure control socket, read-only mode, and timeouts"
+description: "Set VPNB_SOCKET and fail-closed VPN_BYPASS_MCP_READ_ONLY in MCP clients, check read and write timeouts, and review local UNIX socket and secret handling."
+---
+
 # Configuration
 
 The server reads two environment variables. It has no config file and no command-line options other than `--help` and `--version`.

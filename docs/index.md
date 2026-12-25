@@ -1,4 +1,6 @@
 ---
+title: "Control macOS VPN split-tunnel routing from AI agents"
+description: "Local stdio MCP server for the VPN Bypass macOS app: inspect status, routes, and logs or change domains, services, and custom rules, with a read-only mode."
 hide:
   - navigation
 ---

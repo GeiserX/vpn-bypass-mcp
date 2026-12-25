@@ -1,3 +1,8 @@
+---
+title: "Install via npx, binary, or Go and connect MCP clients"
+description: "Install on macOS 13+ with npx, darwin release binaries, or Go source, configure Claude Desktop, Claude Code, Cursor, VS Code, or Codex, and run status."
+---
+
 # Getting started
 
 ## Requirements

@@ -1,3 +1,8 @@
+---
+title: "Split-tunnel VPN and macOS MCP launcher discounts"
+description: "Optional tools that pair with VPN Bypass on a Mac: AdGuard VPN, a Raycast Pro discount, companion projects like CashPilot, and ways to support the project."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with vpn-bypass-mcp on a Mac, from a VPN that splits traffic to a launcher that talks to MCP servers. You do not need any of them to use vpn-bypass-mcp.

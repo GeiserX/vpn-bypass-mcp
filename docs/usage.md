@@ -1,3 +1,8 @@
+---
+title: "MCP tools, prompts, routing modes, and error codes"
+description: "Reference for bypass, vpnOnly, and custom modes, every read and write MCP tool with hints and socket commands, prompts, 4.9.0 requirements, and errors."
+---
+
 # Usage
 
 VPN Bypass is a macOS menu bar app that decides which traffic uses the VPN and which goes around it. This server gives an agent 23 tools, one per app action, and 3 prompts. Each tool sends one request to the app's control socket and returns the app's answer as JSON, unchanged, both as text and as `structuredContent`.
