@@ -1,6 +1,6 @@
 ---
 title: "Split-tunnel VPN and macOS MCP launcher discounts"
-description: "Optional macOS tools that pair with VPN Bypass—AdGuard VPN and Raycast Pro with 10% off—plus companion projects like CashPilot and ways to support."
+description: "Optional tools that pair with VPN Bypass on a Mac: AdGuard VPN, a Raycast Pro discount, companion projects like CashPilot, and ways to support the project."
 ---
 
 # Useful tools & discounts
