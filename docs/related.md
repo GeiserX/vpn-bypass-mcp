@@ -1,3 +1,8 @@
+---
+title: "VPN Bypass app, vpnb CLI, Homebrew tap, and registries"
+description: "Links to the VPN Bypass macOS app, its vpnb command-line client, homebrew-vpn-bypass tap, npm package, official MCP Registry entry, and Glama listing."
+---
+
 # Related projects
 
 ## The app

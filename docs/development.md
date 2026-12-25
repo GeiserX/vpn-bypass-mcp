@@ -1,3 +1,8 @@
+---
+title: "Build, test with fakeapp, debug stdio JSON-RPC, and release"
+description: "Run Go race tests against internal/fakeapp and Node postinstall tests, send raw stdio MCP requests, inspect the socket contract, and tag GoReleaser releases."
+---
+
 # Development
 
 ## Build and test
