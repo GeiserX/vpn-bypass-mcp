@@ -126,7 +126,7 @@ jobs:
               || { echo "::error::checksums.txt has no line for vpn-bypass-mcp_${v}_darwin_${arch}.tar.gz"; exit 1; }
           done
           npm pack --dry-run --json | jq -e '[.[0].files[].path] | index("checksums.txt")'
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Trusted publishing needs npm 11.5.1+ and Node 22.14+; Node 24 ships both.
           node-version: '24'
